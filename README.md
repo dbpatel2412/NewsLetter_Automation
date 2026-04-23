@@ -4,13 +4,16 @@ Prerequisites
 Python 3.10 or higher
 A free OpenRouter account
 A Google account (for sending via Gmail)
+
 Step 1 — Clone the repository
 
 git clone https://github.com/YOUR-USERNAME/newsletter-demo.git
 cd newsletter-demo
+
 Step 2 — Install dependencies
 
 pip install -r requirements.txt
+
 Step 3 — Set up your OpenRouter API key
 Go to openrouter.ai and sign up for a free account
 Navigate to Keys in your dashboard and create a new API key
@@ -18,7 +21,7 @@ Create a file called .env in the project root:
 
 OPENROUTER_API_KEY=your_key_here
 GMAIL_SENDER_EMAIL=your_gmail@gmail.com
-.env is gitignored — it will never be committed to GitHub.
+
 
 Step 4 — Set up Gmail (one-time)
 This pipeline sends emails through your Gmail account using Google's official API.
